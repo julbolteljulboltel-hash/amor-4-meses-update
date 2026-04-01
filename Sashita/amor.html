@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 Meses ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    background: radial-gradient(circle, #1a0000, black);
+    font-family: Arial;
+    color: white;
+    text-align: center;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITULO */
+.titulo {
+    color: red;
+    animation: glow 2s infinite alternate;
+}
+
+/* BOTONES */
+button {
+    border-radius: 15px;
+    border: none;
+    background: crimson;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+}
+
+/* MENSAJE */
+#mensaje {
+    display: none;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* FOTOS */
+img {
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 0 0 15px red;
+}
+
+/* TELARAÑAS */
+.web {
+    position: absolute;
+    top: 0;
+    width: 2px;
+    height: 100px;
+    background: white;
+    animation: swing 3s infinite;
+}
+
+.web::after {
+    content: "🕷️";
+    position: absolute;
+    top: 100px;
+}
+
+/* FLORES */
+.flower {
+    position: absolute;
+    animation: float 5s infinite;
+}
+
+/* CORAZONES */
+.heart {
+    position: absolute;
+    color: red;
+    animation: subir 5s linear infinite;
+}
+
+/* ANIMACIONES */
+@keyframes glow {
+    from {text-shadow:0 0 10px red;}
+    to {text-shadow:0 0 30px crimson;}
+}
+
+@keyframes swing {
+    0%{transform:rotate(10deg);}
+    50%{transform:rotate(-10deg);}
+    100%{transform:rotate(10deg);}
+}
+
+@keyframes float {
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0);}
+}
+
+@keyframes subir {
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-10vh);}
+}
+
+/* 📱 CELULAR */
+@media (max-width: 768px) {
+    .titulo { font-size: 8vw; }
+    button { font-size: 4vw; padding: 12px 20px; }
+    #mensaje { font-size: 4vw; }
+    img { width: 80%; }
+    .flower, .heart { font-size: 5vw; }
+}
+
+/* 💻 PC */
+@media (min-width: 769px) {
+    .titulo { font-size: 50px; }
+    button { font-size: 18px; padding: 12px 25px; }
+    #mensaje { font-size: 18px; }
+    img { width: 250px; }
+    .flower, .heart { font-size: 20px; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- MUSICA -->
+<audio id="musica" loop>
+    <source src="stephanie.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TELARAÑAS -->
+<div class="web" style="left:10%"></div>
+<div class="web" style="left:80%"></div>
+
+<!-- FLORES -->
+<div class="flower" style="left:10%; top:90%;">🌸</div>
+<div class="flower" style="left:30%; top:85%;">🌸</div>
+<div class="flower" style="left:60%; top:88%;">🌸</div>
+<div class="flower" style="left:85%; top:92%;">🌸</div>
+
+<!-- CORAZONES -->
+<script>
+for(let i=0;i<20;i++){
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML="❤️";
+ h.style.left=Math.random()*100+"vw";
+ document.body.appendChild(h);
+}
+</script>
+
+<div class="container">
+
+<div class="titulo">🕷️❤️ 4 MESES CONTIGO ❤️🕷️</div>
+
+<button onclick="mostrar()">💌 Ver mensaje</button>
+<button onclick="playMusic()">🎵 Música</button>
+
+<div id="mensaje">
+
+<p>
+Hola, mi amorsito hermoso. En serio te amo demasiado, en serio estos 4 meses he sido el hombre más feliz porque en serio te amo. Te adoro con toda mi alma. Nunca me imaginé conocer a alguien tan linda y especial como tú. En serio te amo y te adoro con toda mi alma, en serio te amo muchísimo.<br><br>
+
+Quiero tener una vida junto a ti, cuidarnos mutuamente y mimarnos por días y días sin parar. Te amo con mucha locura. Me has ayudado demasiado, me has enseñado demasiadas cosas. Gracias a ti soy quien soy.<br><br>
+
+Te amo, mi linda novia, mi princesa hermosa.<br><br>
+
+Te ama tu lindo novio.<br><br>
+
+MUAKIIII 💋
+</p>
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+
+</div>
+
+</div>
+
+<script>
+function mostrar(){
+ document.getElementById("mensaje").style.display="block";
+}
+
+function playMusic(){
+ document.getElementById("musica").play();
+}
+</script>
+
+</body>
+</html>
